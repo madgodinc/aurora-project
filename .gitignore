@@ -1,6 +1,15 @@
 # Personal posting playbook — not for the public repo
 POSTING_GUIDE.md
 
+# Private notes / credentials / context — NEVER commit
+_PRIVATE_NOTES.md
+_*.md
+*.local.md
+.env
+.env.*
+secrets/
+private/
+
 # OS / editor noise
 .DS_Store
 Thumbs.db
