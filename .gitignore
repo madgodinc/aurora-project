@@ -1,0 +1,10 @@
+# Personal posting playbook — not for the public repo
+POSTING_GUIDE.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
